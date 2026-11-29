@@ -1,7 +1,7 @@
 ---
 title: "Three Leaders, One Table: Historic Trump–Xi–Putin Summit Ends in a Symbolic 'Peace Declaration'"
-author: "Pari"
-cover: "/images/bulletin/your-cover-image.png"
+author: "Pari Sikri"
+cover: "/images/bulletin/29NovI.png"
 order: -18
 ---
 
