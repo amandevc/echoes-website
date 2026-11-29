@@ -1,7 +1,7 @@
 ---
 title: "NASA's Voyager 1 Becomes the First Human-Made Spacecraft to Reach One Light-Day from Earth"
 author: "Preksha Dhiman"
-cover: "/images/bulletin/29NovS.jpg"
+cover: "/images/bulletin/29NovS.jpeg"
 order: -16
 ---
 
